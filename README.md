@@ -9,7 +9,7 @@ The landscape is generated with [{Shan, Shui}\*](https://github.com/LingDong-/sh
 ## Viewing it
 
 - **Online:** [https://y1nfinity.github.io/Shan-Shui-Notebook/](https://y1nfinity.github.io/Shan-Shui-Notebook/)
-- **A particular landscape:** add a seed, e.g. [`?seed=54592`](https://y1nfinity.github.io/Shan-Shui-Notebook/?seed=54592). The same seed always draws the same scroll; without one you get a new landscape each visit.
+- **To choose a landscape:** add a seed, e.g. [`?seed=54592`](https://y1nfinity.github.io/Shan-Shui-Notebook/?seed=54592). The same seed always draws the same scroll; with a blank one, you get a new landscape each visit.
 - **Locally:** open `index.html` in a browser, or serve the folder (`python -m http.server`) and visit `http://localhost:8000`.
 
 Drag, or use the mouse wheel, trackpad or arrow keys, to move along the scroll. Space starts and stops auto-scroll. The ☰ menu has the seed, auto-scroll speed and "Download view as .SVG".
